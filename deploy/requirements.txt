@@ -1,0 +1,5 @@
+gunicorn
+google-generativeai
+flask
+flask-cors
+Pillow

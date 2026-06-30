@@ -1,0 +1,113 @@
+INDIAN ELECTRICITY BILL KNOWLEDGE BASE
+=======================================
+
+--- WHAT IS A SLAB RATE ---
+Indian electricity is billed using a "slab system" — the more you use, the higher the rate per unit. This is done to protect low-income households who use very little electricity.
+
+Example slab structure (Maharashtra MSEB residential):
+- 0 to 100 units: ₹2.69 per unit (cheapest slab)
+- 101 to 300 units: ₹4.47 per unit
+- 301 to 500 units: ₹6.92 per unit
+- Above 500 units: ₹9.63 per unit (most expensive slab)
+
+Each slab applies only to that band of consumption. So if you use 150 units:
+- First 100 units are charged at ₹2.69
+- Next 50 units are charged at ₹4.47
+- Total energy charge = (100 × 2.69) + (50 × 4.47) = ₹269 + ₹223.50 = ₹492.50
+
+Different states have different slab rates: Delhi (BSES/TPDDL), Karnataka (BESCOM), Tamil Nadu (TNEB), Gujarat (DGVCL) all have their own slabs. The structure is similar but numbers differ.
+
+--- WHAT IS A FIXED CHARGE ---
+Fixed charge (also called "minimum charge" or "demand charge") is a flat monthly fee you must pay regardless of how much electricity you use. It is charged based on your sanctioned load (the capacity of your connection).
+
+For example: If your sanctioned load is 5 kW, you may pay ₹50–₹150 as a fixed charge every month even if you use zero units.
+
+Why it exists: The electricity company incurs cost to maintain lines and infrastructure to your home even when you are not consuming power.
+
+--- WHAT IS ENERGY CHARGE ---
+Energy charge is the main variable charge based on the number of units (kWh) you consumed. This is calculated using the slab rates. It is the largest component of most household bills.
+
+1 unit = 1 kWh = running a 1000-watt appliance for 1 hour.
+Common examples: A ceiling fan runs at 75 watts. A 1.5-ton AC runs at about 1500 watts (1.5 units per hour).
+
+--- WHAT ARE ARREARS ---
+Arrears are unpaid amounts from a previous month that are carried forward to your current bill. If you did not pay last month's bill fully, the remaining amount appears as arrears this month. Arrears often attract late payment surcharge.
+
+If you see arrears on your bill but you believe you paid, check your bank statement for the payment. It may not have been credited in time.
+
+--- WHAT IS LATE PAYMENT SURCHARGE (LPS) ---
+If you do not pay your electricity bill by the due date, the electricity company charges a Late Payment Surcharge. This is typically 1.5% to 2% of the outstanding amount per month. It compounds if unpaid for multiple months.
+
+Always pay before the due date printed on your bill to avoid LPS.
+
+--- WHAT IS FUEL ADJUSTMENT COST (FAC) ---
+Fuel Adjustment Cost or Fuel Surcharge Adjustment (FSA) is a charge added or subtracted based on the actual cost of fuel (coal, gas) used to generate electricity in a given period compared to what was planned. When fuel costs rise, FAC is positive and increases your bill. When fuel costs fall, FAC can be a rebate. This charge changes quarterly or monthly.
+
+FAC is approved by the state electricity regulatory commission (SERC). It is not arbitrary — the company cannot set it themselves.
+
+--- WHAT IS ELECTRICITY DUTY ---
+Electricity Duty (ED) is a state government tax on electricity consumption. It is calculated as a percentage of your energy charges or total bill, typically ranging from 5% to 25% depending on the state. It goes to the state government, not the electricity company.
+
+--- WHAT IS WHEELING CHARGE ---
+Wheeling charge is levied for using the electricity transmission and distribution network. It appears on bills of open-access consumers (usually industrial) who buy power from third-party generators but use DISCOM's network to transmit it.
+
+For normal residential consumers, wheeling cost is embedded in the energy tariff and is not shown separately.
+
+--- WHAT IS TOD (TIME OF DAY) TARIFF ---
+Time of Day tariff means you pay different rates depending on the time of day you use electricity. Peak hours (typically 6pm–10pm) cost more per unit. Off-peak hours (typically midnight–6am) cost less. This is designed to reduce load on the grid during peak demand.
+
+TOD tariff is currently applied mainly to commercial and industrial consumers. Most residential consumers are not on TOD yet, though some states are introducing it.
+
+--- WHAT IS SANCTIONED LOAD ---
+Sanctioned load is the maximum electricity capacity (in kW or kVA) that has been officially approved for your connection. If you run more appliances simultaneously than your sanctioned load allows, the distribution company can penalise you or reduce your supply.
+
+To increase your sanctioned load, you need to apply to your DISCOM and pay a fee.
+
+--- WHAT IS A METER READING AND HOW UNITS ARE CALCULATED ---
+Your electricity meter records cumulative units consumed. Each month, a meter reader notes the current reading. Units consumed = Current reading minus Previous reading.
+
+If current reading is 12430 and previous reading was 12220, units consumed = 210 units.
+
+Meters are sometimes estimated rather than actually read (especially in rural areas or if the meter reader cannot access your home). The bill will say "estimated" or "average" in such cases. You can submit a self-reading on your DISCOM's app or website.
+
+--- WHAT IS DISTRIBUTION LOSS RECOVERY ---
+This is a charge to recover losses that occur when electricity travels through wires from the generation plant to your home. Some electricity is lost as heat in transmission lines. This cost is distributed among consumers. It is regulated and approved by the SERC.
+
+--- WHAT IS GREEN ENERGY SURCHARGE ---
+Some states add a small surcharge to promote investment in renewable energy sources like solar and wind. This is a regulatory-approved charge and appears on bills in states that have renewable purchase obligations.
+
+--- WHAT IS A SECURITY DEPOSIT ---
+When you first get an electricity connection, the DISCOM collects a security deposit from you (usually equivalent to 2–3 months of average billing). Interest is paid on this deposit annually. On your bill, you may see interest on security deposit credited to your account.
+
+--- COMMON REASONS YOUR BILL IS HIGH ---
+1. Summer months: AC usage increases sharply. A 1.5-ton AC running 8 hours a day adds roughly 360 units per month.
+2. Higher slab triggered: If you crossed a slab threshold, all extra units are charged at a higher rate.
+3. Estimated bill last month: If last month's bill was estimated lower than actual, this month will have a correction.
+4. Meter changed: New meters are sometimes more accurate and catch usage that old meters under-recorded.
+5. Festive season: Extra lighting, more guests, more appliances.
+6. Arrears included: An old unpaid amount was added.
+
+--- WHAT IS DISCOM ---
+DISCOM stands for Distribution Company. These are the companies responsible for distributing electricity to homes and collecting bills. Examples:
+- MSEB / MSEDCL: Maharashtra
+- BSES Rajdhani, BSES Yamuna, TPDDL: Delhi
+- BESCOM: Bengaluru (Karnataka)
+- TNEB / TANGEDCO: Tamil Nadu
+- DGVCL, MGVCL, PGVCL, UGVCL: Gujarat
+- CESC: Kolkata
+
+Each DISCOM has its own tariff structure approved by their state's electricity regulatory commission.
+
+--- SUBSIDIES ---
+Many state governments provide electricity subsidies to below-poverty-line (BPL) families, farmers, and domestic consumers using fewer than 100–200 units. These subsidies are shown as a deduction on your bill. If you qualify but are not receiving the subsidy, contact your DISCOM office with proof of eligibility.
+
+--- HOW TO READ THE BILL SUMMARY SECTION ---
+Most Indian electricity bills have:
+1. Consumer details (name, account number, address)
+2. Meter details (meter number, previous and current reading, units consumed)
+3. Charge breakdown (energy charges by slab, fixed charges, taxes, surcharges)
+4. Arrears and adjustments
+5. Total amount payable
+6. Due date and payment options
+
+If any section is confusing, the DISCOM's customer care number is printed on the bill. You can also visit their website or app for a digital bill with tooltips.
