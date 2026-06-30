@@ -23,7 +23,7 @@ data class ChatMessage(
     val content: String
 )
 
-private const val SERVER_URL = "http://192.168.1.100:5000"
+private const val SERVER_URL = "https://billreader.onrender.com"
 
 class MainViewModel : ViewModel() {
 

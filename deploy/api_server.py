@@ -83,7 +83,7 @@ def read_bill():
         image_bytes = base64.b64decode(data["image_base64"])
         image = Image.open(io.BytesIO(image_bytes))
 
-        model = genai.GenerativeModel("gemini-1.5-flash")
+        model = genai.GenerativeModel("gemini-2.5-flash")
 
         extract_prompt = """
         Read this Indian electricity bill carefully and extract the following fields.
